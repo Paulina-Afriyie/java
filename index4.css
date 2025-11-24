@@ -1,0 +1,193 @@
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  
+
+}
+
+body{
+ 
+  background-color: rgb(43, 18, 18); 
+  
+}
+
+.menu-btn{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+    display: none;
+}
+
+
+nav{
+    display: flex;
+    gap: 2rem;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 23px;
+    font-size: 20px;
+    
+}
+
+.menu-btn{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+    display: none;
+}
+
+
+header{
+    
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 1rem;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+
+
+.contact1{
+    color: white;
+    margin: 30px;
+    padding: 40px;
+}
+
+.me{
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+
+}
+
+.me span{
+  color: rgb(243, 32, 113);
+}
+
+.connect h1{
+  color: aqua;
+}
+
+.connect p{
+  font-size: 20px;
+}
+
+.connect span{
+  font-size: 20px;
+  color: white;
+}
+
+
+.main{
+    padding: 50px;
+    display: flex;
+}
+
+.socials img{
+  width: 50px;
+  height: 50px;
+  border-radius: 30%;
+  margin-right: 20px;
+
+}
+
+.socials{
+
+  display: flex;
+  align-items: center;
+  margin-top: 18px;
+}
+
+
+
+
+
+.contact {
+  margin: 50px;
+  text-align: center;
+  position: relative;
+  bottom: 4vw;
+
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.contact input,
+
+.contact textarea {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  
+
+}
+
+.contact button {
+  padding: 10px;
+  background: rgb(243, 32, 113);
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bolder;
+  cursor: pointer;
+  border-radius: 5px;
+
+}
+
+.contact button:hover {
+
+  background: #0054d3;
+
+}
+
+
+@media (max-width: 768px) {
+
+
+  .main{
+    padding: 10px;
+ flex-direction: column;
+}
+
+
+.menu-btn{
+  display: block;
+}
+
+
+header nav{
+  display: none;
+  
+}
+
+
+
+
+
+
+
+}
